@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import Picture from "../common/Picture";
 import { useEffect, useState } from "react";
-import { ONLYFANS_URL } from "@/app/lib/constants/urls";
+import { CAMSODA_URL } from "@/app/lib/constants/urls";
 
 const images = ["/images/levels/_1/img-3.jpg", "/images/levels/_1/img-4.png"];
 
@@ -134,7 +134,7 @@ export function Hero() {
             className="flex flex-wrap gap-3 justify-center sm:justify-start"
           >
             <Link
-              href={ONLYFANS_URL}
+              href={CAMSODA_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="relative text-surface-dark font-bold text-[10px] sm:text-xs tracking-widest uppercase px-6 sm:px-8 py-3.5 sm:py-4 transition-all duration-300 hover:scale-[1.02]"

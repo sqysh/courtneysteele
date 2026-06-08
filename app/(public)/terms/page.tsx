@@ -62,7 +62,7 @@ export default function TermsPage() {
             </h2>
             <p>
               This site contains links to third-party platforms including
-              OnlyFans and Instagram. Once you leave this site, you are subject
+              CamSoda and Instagram. Once you leave this site, you are subject
               to those platforms&apos; own terms and conditions. We are not
               responsible for any content, purchases, or interactions that occur
               on external platforms.

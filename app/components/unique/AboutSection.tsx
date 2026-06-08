@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import Picture from "../common/Picture";
-import { ONLYFANS_URL } from "@/app/lib/constants/urls";
+import { CAMSODA_URL } from "@/app/lib/constants/urls";
 
 const GOLD = "linear-gradient(135deg, #7a5c10, #b8922a, #c9a227)";
 const GOLD_TEXT = {
@@ -266,7 +266,7 @@ export function AboutSection() {
             </p>
 
             <Link
-              href={ONLYFANS_URL}
+              href={CAMSODA_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block font-bold text-[11px] tracking-widest uppercase px-6 sm:px-8 py-3.5 sm:py-4 transition-all duration-300 hover:scale-[1.02] w-fit"

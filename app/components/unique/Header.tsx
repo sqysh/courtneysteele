@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ONLYFANS_URL } from "@/app/lib/constants/urls";
+import { CAMSODA_URL } from "@/app/lib/constants/urls";
 
 export function Header() {
   return (
@@ -11,7 +11,7 @@ export function Header() {
         <span className="shrink-0">
           Exclusive{" "}
           <a
-            href={ONLYFANS_URL}
+            href={CAMSODA_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="text-brand-primary hover:underline"

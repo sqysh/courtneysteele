@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Lock } from "lucide-react";
-import { ONLYFANS_URL } from "@/app/lib/constants/urls";
+import { CAMSODA_URL } from "@/app/lib/constants/urls";
 import Picture from "../common/Picture";
 
 const GOLD = "linear-gradient(135deg, #7a5c10, #b8922a, #c9a227)";
@@ -81,7 +81,7 @@ export function CategoriesSection() {
             transition={{ duration: 0.6, delay: i * 0.1 }}
             className="relative group cursor-pointer overflow-hidden"
             style={{ height: "clamp(200px, 45vw, 480px)" }}
-            onClick={() => window.open(ONLYFANS_URL, "_blank")}
+            onClick={() => window.open(CAMSODA_URL, "_blank")}
           >
             {/* Image */}
             <Picture
@@ -205,7 +205,7 @@ export function CategoriesSection() {
         <motion.button
           whileHover={{ scale: 1.02 }}
           whileTap={{ scale: 0.98 }}
-          onClick={() => window.open(ONLYFANS_URL, "_blank")}
+          onClick={() => window.open(CAMSODA_URL, "_blank")}
           className="flex items-center gap-2 sm:gap-3 px-6 sm:px-10 py-3.5 sm:py-4 text-[10px] sm:text-[11px] tracking-[0.25em] uppercase font-bold font-mono text-[#0a0a0a] cursor-pointer w-full sm:w-auto justify-center max-w-xs sm:max-w-none"
           style={{ background: GOLD }}
         >

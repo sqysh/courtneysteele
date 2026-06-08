@@ -49,7 +49,7 @@ export default function CourtneySubscribePage() {
         {/* Divider */}
         <motion.div
           {...fadeUp(0.45)}
-          className="flex items-center gap-3 max-w-[200px] sm:max-w-70 mx-auto mb-8 sm:mb-10"
+          className="flex items-center gap-3 max-w-50 sm:max-w-70 mx-auto mb-8 sm:mb-10"
         >
           <div className="flex-1 h-px bg-brand-primary/15" />
           <div className="w-1.5 h-1.5 bg-brand-primary rotate-45 shrink-0" />
@@ -99,7 +99,7 @@ export default function CourtneySubscribePage() {
           </p>
 
           <Link
-            href="https://onlyfans.com/courtney.steele"
+            href="https://www.camsoda.com/courtneysteele?id=courtneysteele"
             target="_blank"
             rel="noopener noreferrer"
             className="block w-full bg-brand-primary hover:bg-[#d4b87a] text-surface-dark text-[11px] sm:text-[12px] font-medium tracking-[0.2em] uppercase py-4 sm:py-4.5 cursor-pointer transition-colors"

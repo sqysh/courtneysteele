@@ -46,7 +46,7 @@ export default function PrivacyPage() {
               Third-Party Platforms
             </h2>
             <p>
-              This site links to external platforms including OnlyFans and
+              This site links to external platforms including CamSoda and
               Instagram. Those platforms operate independently and have their
               own privacy policies. We have no visibility into or control over
               data collected by those services once you navigate to them.
@@ -84,9 +84,7 @@ export default function PrivacyPage() {
             >
               Contact
             </h2>
-            <p>
-              Questions? Reach out via OnlyFans or Instagram direct message.
-            </p>
+            <p>Questions? Reach out via CamSoda or Instagram direct message.</p>
           </div>
         </div>
 

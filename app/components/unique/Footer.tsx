@@ -1,6 +1,6 @@
 "use client";
 
-import { INSTAGRAM_URL, ONLYFANS_URL } from "@/app/lib/constants/urls";
+import { INSTAGRAM_URL, CAMSODA_URL } from "@/app/lib/constants/urls";
 import { motion } from "framer-motion";
 import Link from "next/link";
 
@@ -11,9 +11,9 @@ const navLinks = [
 
 const socials = [
   {
-    href: ONLYFANS_URL,
+    href: CAMSODA_URL,
     handle: "onlyfans.com/courtney.steele",
-    label: "OnlyFans",
+    label: "CamSoda",
     icon: (
       <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
         <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 4a6 6 0 1 1 0 12A6 6 0 0 1 12 6zm0 2a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" />
@@ -154,7 +154,7 @@ export function Footer() {
             </nav>
           </div>
 
-          {/* Right — OnlyFans */}
+          {/* Right — CamSoda */}
           <div className="grid sm:grid-cols-2 gap-8">
             {socials.map((s) => (
               <motion.button
