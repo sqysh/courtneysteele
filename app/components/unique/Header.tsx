@@ -18,12 +18,17 @@ export function Header() {
           </a>
         </span>
 
-        <div className="flex items-center gap-1.5 text-green-400 text-[10px] tracking-widest">
-          <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse shrink-0" />
+        <a
+          href={CAMSODA_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-1.5 text-brand-primary/70 text-[10px] tracking-widest hover:text-brand-primary transition-colors"
+        >
+          <span className="w-1.5 h-1.5 rounded-full bg-brand-primary/70 shrink-0" />
           <span className="hidden sm:inline uppercase font-mono">
-            Chat Live Now
+            Live Chat on CamSoda
           </span>
-        </div>
+        </a>
       </div>
 
       {/* Main nav */}

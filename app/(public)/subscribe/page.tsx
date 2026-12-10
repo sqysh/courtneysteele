@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import Link from "next/link";
 
 const fadeUp = (delay = 0) => ({
@@ -21,14 +21,14 @@ export default function CourtneySubscribePage() {
     <div className="flex flex-col text-[#f0ece4] font-sans">
       {/* HERO */}
       <section className="px-3 sm:px-6 pt-12 sm:pt-16 lg:pt-20 pb-8 sm:pb-10 max-w-170 mx-auto w-full text-center">
-        <motion.p
+        <m.p
           {...fadeUp(0.2)}
           className="text-[9px] sm:text-[10px] tracking-[0.25em] uppercase text-brand-primary mb-4 sm:mb-5"
         >
           Courtney Steele — Official Channel
-        </motion.p>
+        </m.p>
 
-        <motion.h1
+        <m.h1
           {...fadeUp(0.3)}
           className="font-playfair font-black leading-[1.08] text-[#f0ece4] mb-4 sm:mb-5"
           style={{ fontSize: "clamp(30px, 8vw, 62px)" }}
@@ -36,28 +36,28 @@ export default function CourtneySubscribePage() {
           Life, Style &amp;
           <br />
           <em className="italic text-brand-primary">Everything Between</em>
-        </motion.h1>
+        </m.h1>
 
-        <motion.p
+        <m.p
           {...fadeUp(0.4)}
           className="text-[13px] sm:text-[15px] leading-[1.7] text-[#6b6560] font-light max-w-120 mx-auto mb-7 sm:mb-9 px-2 sm:px-0"
         >
           Behind-the-scenes content, early access drops, and the moments that
           don&apos;t make the feed — all in one place.
-        </motion.p>
+        </m.p>
 
         {/* Divider */}
-        <motion.div
+        <m.div
           {...fadeUp(0.45)}
           className="flex items-center gap-3 max-w-50 sm:max-w-70 mx-auto mb-8 sm:mb-10"
         >
           <div className="flex-1 h-px bg-brand-primary/15" />
           <div className="w-1.5 h-1.5 bg-brand-primary rotate-45 shrink-0" />
           <div className="flex-1 h-px bg-brand-primary/15" />
-        </motion.div>
+        </m.div>
 
         {/* Perks strip */}
-        <motion.div
+        <m.div
           {...fadeUp(0.5)}
           className="flex border border-brand-primary/15 mb-10 sm:mb-14"
         >
@@ -76,12 +76,12 @@ export default function CourtneySubscribePage() {
               </div>
             </div>
           ))}
-        </motion.div>
+        </m.div>
       </section>
 
       {/* SUBSCRIBE CARD */}
       <section className="px-3 sm:px-6 pb-16 sm:pb-20">
-        <motion.div
+        <m.div
           {...fadeUp(0.6)}
           className="max-w-130 mx-auto bg-[#111] border border-brand-primary/15 p-6 sm:p-10 relative overflow-hidden text-center"
         >
@@ -106,7 +106,7 @@ export default function CourtneySubscribePage() {
           >
             Subscribe Now →
           </Link>
-        </motion.div>
+        </m.div>
       </section>
     </div>
   );

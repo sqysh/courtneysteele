@@ -1,7 +1,7 @@
 "use client";
 
 import { INSTAGRAM_URL, CAMSODA_URL } from "@/app/lib/constants/urls";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import Link from "next/link";
 
 const navLinks = [
@@ -110,7 +110,7 @@ export function Footer() {
         <div className="max-w-245 lg:max-w-285 xl:max-w-350 mx-auto px-6 md:px-10 py-16 grid lg:grid-cols-2 gap-12 items-center">
           {/* Left — logo + nav */}
           <div>
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
@@ -130,12 +130,12 @@ export function Footer() {
                   Exclusive Access
                 </p>
               </div>
-            </motion.div>
+            </m.div>
 
             {/* Nav */}
             <nav className="flex flex-wrap gap-x-6 gap-y-3 mb-8">
               {navLinks.map((link, i) => (
-                <motion.div
+                <m.div
                   key={link.label}
                   initial={{ opacity: 0, y: 8 }}
                   whileInView={{ opacity: 1, y: 0 }}
@@ -149,7 +149,7 @@ export function Footer() {
                     <span style={{ color: "rgba(180,140,30,0.7)" }}>✦</span>
                     {link.label}
                   </Link>
-                </motion.div>
+                </m.div>
               ))}
             </nav>
           </div>
@@ -157,7 +157,7 @@ export function Footer() {
           {/* Right — CamSoda */}
           <div className="grid sm:grid-cols-2 gap-8">
             {socials.map((s) => (
-              <motion.a
+              <m.a
                 key={s.label}
                 href={s.href}
                 target="_blank"
@@ -185,7 +185,7 @@ export function Footer() {
                     {s.handle}
                   </span>
                 </div>
-              </motion.a>
+              </m.a>
             ))}
           </div>
         </div>

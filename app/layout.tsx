@@ -3,6 +3,7 @@ import { Lexend, Merriweather, Metal_Mania } from "next/font/google";
 import "./globals.css";
 import RootLayoutWrapper from "./root-layout";
 import { GoogleAnalytics } from "@next/third-parties/google";
+import { MotionProvider } from "./components/common/MotionProvider";
 
 const lexend = Lexend({
   variable: "--font-lexend",
@@ -61,7 +62,9 @@ export default function RootLayout({
       className={`${lexend.variable} ${merriweather.variable} ${metalMania.variable} h-full antialiased`}
     >
       <body className={`min-h-full flex flex-col`}>
-        <RootLayoutWrapper>{children}</RootLayoutWrapper>
+        <MotionProvider>
+          <RootLayoutWrapper>{children}</RootLayoutWrapper>
+        </MotionProvider>
       </body>
       <GoogleAnalytics gaId="G-YJDR2VKJ0E" />
     </html>

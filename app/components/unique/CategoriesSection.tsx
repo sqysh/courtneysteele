@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Lock } from "lucide-react";
 import { CAMSODA_URL } from "@/app/lib/constants/urls";
 import Picture from "../common/Picture";
@@ -34,7 +34,7 @@ export function CategoriesSection() {
   return (
     <section className="w-full bg-black overflow-hidden">
       {/* Header */}
-      <motion.div
+      <m.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
@@ -69,12 +69,12 @@ export function CategoriesSection() {
         <p className="text-white/30 text-xs sm:text-sm tracking-wide mt-3 sm:mt-4 font-mono">
           Subscribe to access all categories
         </p>
-      </motion.div>
+      </m.div>
 
       {/* Image strip — 2 cols mobile, 4 cols lg */}
       <div className="grid grid-cols-2 lg:grid-cols-4 w-full">
         {categories.map((cat, i) => (
-          <motion.a
+          <m.a
             key={cat.title}
             href={CAMSODA_URL}
             target="_blank"
@@ -132,7 +132,7 @@ export function CategoriesSection() {
 
             {/* Center lock */}
             <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 sm:gap-3 z-10">
-              <motion.div
+              <m.div
                 whileHover={{ scale: 1.1 }}
                 className="flex items-center justify-center rounded-full"
                 style={{
@@ -147,7 +147,7 @@ export function CategoriesSection() {
                   className="w-4 h-4 sm:w-5 sm:h-5"
                   style={{ color: "rgba(180,140,30,0.9)" }}
                 />
-              </motion.div>
+              </m.div>
 
               <span
                 className="text-[8px] sm:text-[9px] tracking-[0.2em] sm:tracking-[0.25em] uppercase font-mono font-bold px-2 sm:px-3 py-1"
@@ -161,14 +161,14 @@ export function CategoriesSection() {
                 Subscribers Only
               </span>
             </div>
-          </motion.a>
+          </m.a>
         ))}
       </div>
 
       {/* Titles bar */}
       <div className="grid grid-cols-2 lg:grid-cols-4 w-full bg-black pt-10 sm:pt-14 pb-8 sm:pb-10">
         {categories.map((cat, i) => (
-          <motion.div
+          <m.div
             key={cat.title}
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -192,12 +192,12 @@ export function CategoriesSection() {
                   "linear-gradient(to right, transparent, rgba(180,140,30,0.3), transparent)",
               }}
             />
-          </motion.div>
+          </m.div>
         ))}
       </div>
 
       {/* Unlock CTA */}
-      <motion.div
+      <m.div
         initial={{ opacity: 0, y: 16 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
@@ -206,7 +206,7 @@ export function CategoriesSection() {
         <p className="text-white/20 text-[10px] sm:text-xs tracking-[0.2em] uppercase font-mono text-center">
           199+ exclusive posts waiting
         </p>
-        <motion.a
+        <m.a
           href={CAMSODA_URL}
           target="_blank"
           rel="noopener noreferrer"
@@ -217,8 +217,8 @@ export function CategoriesSection() {
         >
           <Lock className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" />
           Unlock All Content
-        </motion.a>
-      </motion.div>
+        </m.a>
+      </m.div>
     </section>
   );
 }

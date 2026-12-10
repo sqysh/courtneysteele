@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { FC, memo, MouseEventHandler } from "react";
+import { CSSProperties, FC, memo, MouseEventHandler } from "react";
 
 interface PictureProps {
   src: string;
@@ -12,7 +12,7 @@ interface PictureProps {
   sizes?: string;
   role?: string;
   decorative?: boolean;
-  style?: any;
+  style?: CSSProperties;
 }
 
 const Picture: FC<PictureProps> = ({

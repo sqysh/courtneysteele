@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import Link from "next/link";
 import Picture from "../common/Picture";
 
@@ -49,7 +49,7 @@ export function TiersSection() {
     <section className="w-full bg-black py-24 px-4 md:px-10 overflow-hidden">
       <div className="max-w-245 lg:max-w-285 xl:max-w-350 mx-auto">
         {/* Header */}
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
@@ -89,12 +89,12 @@ export function TiersSection() {
             View All Options
             <span>→</span>
           </Link>
-        </motion.div>
+        </m.div>
 
         {/* Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {tiers.map((tier, i) => (
-            <motion.div
+            <m.div
               key={tier.title}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -225,7 +225,7 @@ export function TiersSection() {
                   {tier.cta} →
                 </Link>
               </div>
-            </motion.div>
+            </m.div>
           ))}
         </div>
       </div>

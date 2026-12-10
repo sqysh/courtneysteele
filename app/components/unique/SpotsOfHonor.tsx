@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { m, AnimatePresence } from "framer-motion";
 import Picture from "../common/Picture";
 import { X } from "lucide-react";
 
@@ -33,7 +33,7 @@ function Sparkle({
   dy: number;
 }) {
   return (
-    <motion.div
+    <m.div
       className="absolute pointer-events-none rounded-full"
       style={{
         left: `${x}%`,
@@ -100,7 +100,7 @@ function GlitterOverlay({ revealed }: { revealed: boolean }) {
   return (
     <AnimatePresence>
       {!revealed && (
-        <motion.div
+        <m.div
           className="absolute inset-0 z-10"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1, transition: { duration: 0.8 } }}
@@ -112,7 +112,7 @@ function GlitterOverlay({ revealed }: { revealed: boolean }) {
 
           {/* Tap to reveal hint */}
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 z-20">
-            <motion.div
+            <m.div
               animate={{ scale: [1, 1.06, 1] }}
               transition={{
                 duration: 2.5,
@@ -122,7 +122,7 @@ function GlitterOverlay({ revealed }: { revealed: boolean }) {
               className="flex flex-col items-center gap-2"
             >
               <div className="relative w-14 h-14 flex items-center justify-center">
-                <motion.div
+                <m.div
                   animate={{ scale: [1, 1.5, 1], opacity: [0.5, 0, 0.5] }}
                   transition={{ duration: 2, repeat: Infinity }}
                   className="absolute inset-0 rounded-full"
@@ -155,9 +155,9 @@ function GlitterOverlay({ revealed }: { revealed: boolean }) {
               >
                 Tap to Reveal
               </span>
-            </motion.div>
+            </m.div>
           </div>
-        </motion.div>
+        </m.div>
       )}
     </AnimatePresence>
   );
@@ -171,15 +171,18 @@ function Lightbox({ src, onClose }: { src: string; onClose: () => void }) {
   }, [onClose]);
 
   return (
-    <motion.div
+    <m.div
       className="fixed inset-0 z-50 flex items-center justify-center p-4"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label="Spots of Honor"
       style={{ background: "rgba(0,0,0,0.95)", backdropFilter: "blur(8px)" }}
     >
-      <motion.div
+      <m.div
         initial={{ scale: 0.9, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         exit={{ scale: 0.9, opacity: 0 }}
@@ -208,6 +211,7 @@ function Lightbox({ src, onClose }: { src: string; onClose: () => void }) {
         />
         <button
           onClick={onClose}
+          autoFocus
           className="absolute -top-10 right-0 flex items-center gap-2 text-white/40 hover:text-white transition-colors"
         >
           <X className="w-4 h-4" />
@@ -215,8 +219,8 @@ function Lightbox({ src, onClose }: { src: string; onClose: () => void }) {
             Close
           </span>
         </button>
-      </motion.div>
-    </motion.div>
+      </m.div>
+    </m.div>
   );
 }
 
@@ -243,19 +247,32 @@ function HonorCard({
 
   return (
     <>
-      <motion.div
+      <m.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: index * 0.15 }}
         className="flex flex-col gap-3"
       >
         <div
-          className="relative overflow-hidden cursor-pointer group"
+          role="button"
+          tabIndex={0}
+          aria-label={
+            revealed
+              ? `View Spots of Honor ${label} full size`
+              : `Reveal Spots of Honor ${label}`
+          }
+          className="relative overflow-hidden cursor-pointer group focus-visible:outline-1 focus-visible:outline-brand-primary focus-visible:outline-offset-4"
           style={{
             aspectRatio: "3/4",
             border: "1px solid rgba(180,140,30,0.15)",
           }}
           onClick={handleClick}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              handleClick();
+            }
+          }}
         >
           {/* Image — always rendered but hidden by overlay until reveal */}
           <Picture
@@ -277,11 +294,11 @@ function HonorCard({
           {/* Revealed — hover to open lightbox */}
           <AnimatePresence>
             {revealed && (
-              <motion.div
+              <m.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
-                className="absolute inset-0 flex items-center justify-center z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                className="absolute inset-0 flex items-center justify-center z-10 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300"
                 style={{ background: "rgba(0,0,0,0.3)" }}
               >
                 <span
@@ -290,7 +307,7 @@ function HonorCard({
                 >
                   View Full
                 </span>
-              </motion.div>
+              </m.div>
             )}
           </AnimatePresence>
 
@@ -316,7 +333,7 @@ function HonorCard({
             </span>
           </div>
         </div>
-      </motion.div>
+      </m.div>
 
       <AnimatePresence>
         {lightboxOpen && (
@@ -330,7 +347,7 @@ function HonorCard({
 export function SpotsOfHonorSection() {
   return (
     <section className="w-full bg-black overflow-hidden py-16 sm:py-24 px-3 sm:px-6 md:px-10">
-      <motion.div
+      <m.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
@@ -371,7 +388,7 @@ export function SpotsOfHonorSection() {
         >
           ✦ Tap each to reveal ✦
         </p>
-      </motion.div>
+      </m.div>
 
       <div className="max-w-245 lg:max-w-285 xl:max-w-350 mx-auto">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">

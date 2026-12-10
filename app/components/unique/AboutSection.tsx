@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import Link from "next/link";
 import Picture from "../common/Picture";
 import { CAMSODA_URL } from "@/app/lib/constants/urls";
@@ -48,7 +48,7 @@ export function AboutSection() {
         <div className="relative py-10 sm:py-14 lg:py-16 px-0 sm:px-2 md:px-4">
           <div className="grid grid-cols-2 gap-0 max-w-sm mx-auto lg:max-w-none">
             {/* Top left — feature card */}
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
@@ -78,10 +78,10 @@ export function AboutSection() {
                   One creator, endless content
                 </p>
               </div>
-            </motion.div>
+            </m.div>
 
             {/* Top right — image blurred */}
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
@@ -118,10 +118,10 @@ export function AboutSection() {
                   </svg>
                 </div>
               </div>
-            </motion.div>
+            </m.div>
 
             {/* Bottom left — image blurred */}
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.15 }}
@@ -158,10 +158,10 @@ export function AboutSection() {
                   </svg>
                 </div>
               </div>
-            </motion.div>
+            </m.div>
 
             {/* Bottom right — feature card */}
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
@@ -191,12 +191,12 @@ export function AboutSection() {
                   Photos, videos &amp; exclusives updated weekly
                 </p>
               </div>
-            </motion.div>
+            </m.div>
           </div>
         </div>
 
         {/* Right — about content */}
-        <motion.div
+        <m.div
           initial={{ opacity: 0, x: 30 }}
           whileInView={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6 }}
@@ -290,7 +290,7 @@ export function AboutSection() {
               ✦ Courtney Steele ✦ Exclusive Content
             </p>
           </div>
-        </motion.div>
+        </m.div>
       </div>
     </section>
   );
