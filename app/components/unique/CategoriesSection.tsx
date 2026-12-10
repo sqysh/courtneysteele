@@ -74,14 +74,17 @@ export function CategoriesSection() {
       {/* Image strip — 2 cols mobile, 4 cols lg */}
       <div className="grid grid-cols-2 lg:grid-cols-4 w-full">
         {categories.map((cat, i) => (
-          <motion.div
+          <motion.a
             key={cat.title}
+            href={CAMSODA_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${cat.title} — subscribers only`}
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: i * 0.1 }}
-            className="relative group cursor-pointer overflow-hidden"
+            className="relative block group cursor-pointer overflow-hidden"
             style={{ height: "clamp(200px, 45vw, 480px)" }}
-            onClick={() => window.open(CAMSODA_URL, "_blank")}
           >
             {/* Image */}
             <Picture
@@ -158,7 +161,7 @@ export function CategoriesSection() {
                 Subscribers Only
               </span>
             </div>
-          </motion.div>
+          </motion.a>
         ))}
       </div>
 
@@ -203,16 +206,18 @@ export function CategoriesSection() {
         <p className="text-white/20 text-[10px] sm:text-xs tracking-[0.2em] uppercase font-mono text-center">
           199+ exclusive posts waiting
         </p>
-        <motion.button
+        <motion.a
+          href={CAMSODA_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           whileHover={{ scale: 1.02 }}
           whileTap={{ scale: 0.98 }}
-          onClick={() => window.open(CAMSODA_URL, "_blank")}
           className="flex items-center gap-2 sm:gap-3 px-6 sm:px-10 py-3.5 sm:py-4 text-[10px] sm:text-[11px] tracking-[0.25em] uppercase font-bold font-mono text-[#0a0a0a] cursor-pointer w-full sm:w-auto justify-center max-w-xs sm:max-w-none"
           style={{ background: GOLD }}
         >
           <Lock className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" />
           Unlock All Content
-        </motion.button>
+        </motion.a>
       </motion.div>
     </section>
   );

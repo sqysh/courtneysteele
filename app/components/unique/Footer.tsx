@@ -12,7 +12,7 @@ const navLinks = [
 const socials = [
   {
     href: CAMSODA_URL,
-    handle: "onlyfans.com/courtney.steele",
+    handle: "camsoda.com/courtneysteele",
     label: "CamSoda",
     icon: (
       <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
@@ -157,9 +157,11 @@ export function Footer() {
           {/* Right — CamSoda */}
           <div className="grid sm:grid-cols-2 gap-8">
             {socials.map((s) => (
-              <motion.button
+              <motion.a
                 key={s.label}
-                onClick={() => window.open(s.href, "_blank")}
+                href={s.href}
+                target="_blank"
+                rel="noopener noreferrer"
                 initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
@@ -183,7 +185,7 @@ export function Footer() {
                     {s.handle}
                   </span>
                 </div>
-              </motion.button>
+              </motion.a>
             ))}
           </div>
         </div>

@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import Link from "next/link";
 import Picture from "../common/Picture";
 import { useEffect, useState } from "react";
@@ -24,34 +23,28 @@ export function Hero() {
         {/* Content */}
         <div className="relative z-20 py-10 sm:py-24 w-full text-center sm:text-left">
           {/* Film strip accent */}
-          <motion.div
-            initial={{ opacity: 0, scaleX: 0 }}
-            animate={{ opacity: 1, scaleX: 1 }}
-            transition={{ duration: 0.6 }}
-            className="flex items-center justify-center sm:justify-start gap-2 mb-6 sm:mb-8"
+          <div
+            style={{ animationDuration: "0.6s" }}
+            className="fade-up flex items-center justify-center sm:justify-start gap-2 mb-6 sm:mb-8"
           >
             <div className="h-px w-8 sm:w-12 bg-brand-primary/60" />
             <span className="text-[9px] tracking-[0.3em] uppercase text-brand-primary/40 font-mono">
               400TX ✦ 35mm
             </span>
             <div className="h-px w-8 sm:w-12 bg-brand-primary/20" />
-          </motion.div>
+          </div>
 
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="text-brand-primary/50 text-[9px] sm:text-xs tracking-[0.35em] uppercase font-mono mb-4 sm:mb-6"
+          <p
+            className="fade-up text-brand-primary/50 text-[9px] sm:text-xs tracking-[0.35em] uppercase font-mono mb-4 sm:mb-6"
           >
             ✦ Your favorite plaything ✦
-          </motion.p>
+          </p>
 
-          <motion.h1
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-bold leading-[1.05] mb-2 font-merriweather"
+          <h1
+            className="fade-up font-bold leading-[1.05] mb-2 font-merriweather"
             style={{
+              animationDelay: "0.1s",
+              animationDuration: "0.8s",
               fontSize: "clamp(48px, 12vw, 110px)",
               background:
                 "linear-gradient(135deg, #7a5c10 0%, #b8922a 30%, #c9a227 50%, #b8922a 70%, #7a5c10 100%)",
@@ -93,14 +86,12 @@ export function Hero() {
             >
               Steele
             </span>
-          </motion.h1>
+          </h1>
 
           {/* Divider */}
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="flex items-center justify-center sm:justify-start gap-3 mb-6 sm:mb-8"
+          <div
+            style={{ animationDelay: "0.2s" }}
+            className="fade-up flex items-center justify-center sm:justify-start gap-3 mb-6 sm:mb-8"
           >
             <div
               className="h-px w-16 sm:w-20"
@@ -116,22 +107,18 @@ export function Hero() {
                 opacity: 0.3,
               }}
             />
-          </motion.div>
+          </div>
 
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.25 }}
-            className="text-white/25 text-sm sm:text-base max-w-xs mx-auto sm:mx-0 mb-8 sm:mb-12 italic font-merriweather leading-relaxed"
+          <p
+            style={{ animationDelay: "0.25s" }}
+            className="fade-up text-white/25 text-sm sm:text-base max-w-xs mx-auto sm:mx-0 mb-8 sm:mb-12 italic font-merriweather leading-relaxed"
           >
             Cheap thrills, but not that cheap
-          </motion.p>
+          </p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-            className="flex flex-wrap gap-3 justify-center sm:justify-start"
+          <div
+            style={{ animationDelay: "0.3s" }}
+            className="fade-up flex flex-wrap gap-3 justify-center sm:justify-start"
           >
             <Link
               href={CAMSODA_URL}
@@ -147,18 +134,16 @@ export function Hero() {
             >
               Subscribe Now
             </Link>
-          </motion.div>
+          </div>
 
           {/* Frame counter */}
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1 }}
-            className="mt-8 sm:mt-12 text-[9px] tracking-[0.3em] uppercase text-brand-primary/20 font-mono"
+          <p
+            style={{ animationDelay: "1s" }}
+            className="fade-in mt-8 sm:mt-12 text-[9px] tracking-[0.3em] uppercase text-brand-primary/20 font-mono"
           >
             {String(currentPhoto + 1).padStart(2, "0")} /{" "}
             {String(images.length).padStart(2, "0")}
-          </motion.p>
+          </p>
         </div>
 
         {/* Image */}
