@@ -202,6 +202,7 @@ function Lightbox({ src, onClose }: { src: string; onClose: () => void }) {
         <Picture
           src={src}
           alt="Spots of Honor"
+          sizes="(min-width: 672px) 672px, 100vw"
           className="w-full max-h-[90vh] object-contain"
           priority={false}
         />
@@ -260,6 +261,7 @@ function HonorCard({
           <Picture
             src={src}
             alt={`Spots of Honor ${label}`}
+            sizes="(min-width: 640px) 33vw, 100vw"
             priority={false}
             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             style={{

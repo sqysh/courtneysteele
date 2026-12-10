@@ -21,6 +21,7 @@ export function AboutSection() {
         <Picture
           src="/images/g-sparkles-2.png"
           alt=""
+          sizes="(min-width: 1024px) 75vw, 100vw"
           className="absolute top-0 right-0 w-full lg:w-3/4 h-full object-cover opacity-30 sm:opacity-40"
           priority={false}
         />
@@ -88,6 +89,7 @@ export function AboutSection() {
             >
               <Picture
                 src="/images/levels/_2/img-10.JPG"
+                sizes="200px"
                 alt="Courtney Steele"
                 priority={false}
                 className="object-cover w-full h-full grayscale transition-all duration-700"
@@ -128,6 +130,7 @@ export function AboutSection() {
               <Picture
                 priority={false}
                 src="/images/levels/_2/img-10.JPG"
+                sizes="200px"
                 alt="Creator"
                 className="object-cover w-full h-full transition-all duration-700"
               />

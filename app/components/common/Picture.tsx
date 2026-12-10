@@ -30,7 +30,7 @@ const Picture: FC<PictureProps> = ({
 }) => {
   // Decorative images must have empty alt and aria-hidden
   // If decorative prop is passed, override whatever alt was given
-  const resolvedAlt = decorative ? "" : alt || "Boys & Girls Club of Lynn";
+  const resolvedAlt = decorative ? "" : alt || "Courtney Steele";
   const ariaHidden = decorative ? true : undefined;
 
   return (
@@ -44,7 +44,6 @@ const Picture: FC<PictureProps> = ({
       priority={priority}
       loading={priority ? "eager" : "lazy"}
       sizes={sizes}
-      unoptimized
       role={role}
       aria-hidden={ariaHidden}
       style={style}

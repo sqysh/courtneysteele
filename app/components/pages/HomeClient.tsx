@@ -1,5 +1,3 @@
-"use client";
-
 import { KodakImageMarquee } from "../common/KodakImageMarquee";
 import { AboutSection } from "../unique/AboutSection";
 import { CategoriesSection } from "../unique/CategoriesSection";

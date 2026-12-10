@@ -117,6 +117,7 @@ export function TiersSection() {
                   priority={false}
                   src={tier.image}
                   alt={tier.title}
+                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                   className="object-cover transition-all duration-700 w-full h-full"
                 />
 

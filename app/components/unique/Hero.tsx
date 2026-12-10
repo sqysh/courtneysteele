@@ -179,6 +179,7 @@ export function Hero() {
             src={images[0]}
             priority
             alt="Courtney Steele"
+            sizes="(min-width: 640px) 50vw, 100vw"
             className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
               currentPhoto === 0 ? "opacity-100" : "opacity-0"
             }`}
@@ -186,6 +187,7 @@ export function Hero() {
           <Picture
             src={images[1]}
             alt="Courtney Steele"
+            sizes="(min-width: 640px) 50vw, 100vw"
             className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
               currentPhoto === 1 ? "opacity-100" : "opacity-0"
             }`}

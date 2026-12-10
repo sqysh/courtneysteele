@@ -88,6 +88,7 @@ export function CategoriesSection() {
               priority={false}
               src={cat.image}
               alt="Locked content"
+              sizes="(min-width: 1024px) 12vw, 25vw"
               className="object-cover w-full h-full transition-all duration-700 group-hover:scale-105"
             />
 

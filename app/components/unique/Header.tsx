@@ -1,5 +1,3 @@
-"use client";
-
 import Link from "next/link";
 import { CAMSODA_URL } from "@/app/lib/constants/urls";
 
