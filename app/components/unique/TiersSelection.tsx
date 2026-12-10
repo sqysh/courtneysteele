@@ -3,6 +3,7 @@
 import { m } from "framer-motion";
 import Link from "next/link";
 import Picture from "../common/Picture";
+import { CAMSODA_URL } from "@/app/lib/constants/urls";
 
 const tiers = [
   {
@@ -12,7 +13,7 @@ const tiers = [
     detail: "Exclusive photos & videos updated weekly",
     price: "$6.66/mo",
     cta: "Subscribe Now",
-    href: "https://www.camsoda.com/courtneysteele?id=courtneysteele",
+    href: CAMSODA_URL,
     featured: true,
   },
   {
@@ -22,7 +23,7 @@ const tiers = [
     detail: "Lock in 3 months of exclusive content",
     price: "$18.98 total",
     cta: "Get the Bundle",
-    href: "https://www.camsoda.com/courtneysteele?id=courtneysteele",
+    href: CAMSODA_URL,
   },
   {
     image: "/images/levels/_4/img-11.JPG",
@@ -31,7 +32,7 @@ const tiers = [
     detail: "Half a year of exclusive content",
     price: "$35.96 total",
     cta: "Get the Bundle",
-    href: "https://www.camsoda.com/courtneysteele?id=courtneysteele",
+    href: CAMSODA_URL,
   },
   {
     image: "/images/levels/_4/img-16.JPG",
@@ -40,7 +41,7 @@ const tiers = [
     detail: "Best value — a full year of exclusive content",
     price: "$63.94 total",
     cta: "Best Value →",
-    href: "https://www.camsoda.com/courtneysteele?id=courtneysteele",
+    href: CAMSODA_URL,
   },
 ];
 

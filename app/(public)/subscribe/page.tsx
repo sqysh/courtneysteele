@@ -2,6 +2,7 @@
 
 import { m } from "framer-motion";
 import Link from "next/link";
+import { CAMSODA_URL } from "@/app/lib/constants/urls";
 
 const fadeUp = (delay = 0) => ({
   initial: { opacity: 0, y: 24 },
@@ -99,7 +100,7 @@ export default function CourtneySubscribePage() {
           </p>
 
           <Link
-            href="https://www.camsoda.com/courtneysteele?id=courtneysteele"
+            href={CAMSODA_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="block w-full bg-brand-primary hover:bg-[#d4b87a] text-surface-dark text-[11px] sm:text-[12px] font-medium tracking-[0.2em] uppercase py-4 sm:py-4.5 cursor-pointer transition-colors"
