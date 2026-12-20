@@ -201,7 +201,7 @@ export function Footer() {
           style={{ color: "rgba(255,255,255,0.2)" }}
         >
           © {new Date().getFullYear()} Courtney Steele. All rights reserved. Website by{" "}
-          <a href="https://www.sqysh.com" target="_blank" rel="noopener" className="transition-opacity hover:opacity-70">
+          <a href="https://www.sqysh.com/?utm_source=courtneysteele&utm_medium=referral&utm_campaign=client_footer" target="_blank" rel="noopener" className="transition-opacity hover:opacity-70">
             Sqysh
           </a>
         </p>
