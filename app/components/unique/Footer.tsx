@@ -200,7 +200,10 @@ export function Footer() {
           className="text-xs font-mono"
           style={{ color: "rgba(255,255,255,0.2)" }}
         >
-          © {new Date().getFullYear()} Courtney Steele. All rights reserved.
+          © {new Date().getFullYear()} Courtney Steele. All rights reserved. Website by{" "}
+          <a href="https://www.sqysh.com" target="_blank" rel="noopener" className="transition-opacity hover:opacity-70">
+            Sqysh
+          </a>
         </p>
         <div className="flex items-center gap-6">
           <Link
